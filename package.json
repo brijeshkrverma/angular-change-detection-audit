@@ -1,0 +1,16 @@
+{
+  "name": "angular-change-detection-audit",
+  "version": "1.0.0",
+  "description": "Static heuristic scanner for Angular change-detection risks",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "audit": "node tools/angular-change-detection-audit.cjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
